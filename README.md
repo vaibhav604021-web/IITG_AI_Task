@@ -1,6 +1,6 @@
 # Predictive Paradox — Summary Report
 **IITG.ai Recruitment Task | Electricity Demand Forecasting**
-**Model: LightGBM | Train: 2015–2023 | Test: 2024 (strict hold-out)**
+**Model: LightGBM | Train: 2015–2023 | Test: 2024s**
 
 ---
 
